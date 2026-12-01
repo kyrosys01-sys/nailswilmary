@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nails'wilmary · Uñas a domicilio</title>
+<meta name="description" content="Manicura y pedicura a domicilio. Manos y pies desde 10 $. Reserva por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+  :root {
+    --cream: oklch(96.5% 0.022 65);
+    --paper: oklch(99% 0.008 65);
+    --blush: oklch(90% 0.055 25);
+    --blush-deep: oklch(82% 0.08 22);
+    --ink: oklch(23% 0.055 10);
+    --ink-2: oklch(43% 0.05 12);
+    --line: oklch(86% 0.035 35);
+    --berry: oklch(36% 0.13 10);
+    --berry-hi: oklch(44% 0.155 12);
+    --berry-lo: oklch(29% 0.105 8);
+    --on-berry: oklch(96.5% 0.022 65);
+    --on-berry-2: oklch(84% 0.07 28);
+    --gold: oklch(80% 0.1 75);
+    --f-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --f-body: "Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-color: var(--berry) var(--cream); }
+  body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--f-body); font-size: 17px; line-height: 1.55; caret-color: var(--berry); padding-bottom: 84px; }
+  ::selection { background: var(--berry); color: var(--on-berry); }
+  a { color: var(--berry-hi); text-underline-offset: 0.2em; }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
+  h1, h2, h3, p, ul, ol { margin: 0; }
+  h1, h2 { font-family: var(--f-display); font-weight: 600; letter-spacing: -0.025em; line-height: 1; text-wrap: balance; }
+  h1 em, h2 em { font-style: italic; font-weight: 400; }
+  p { text-wrap: pretty; }
+  img { display: block; max-width: 100%; }
+  .wrap { width: min(1120px, 100% - 44px); margin-inline: auto; }
+
+  /* Botones */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 58px; padding: 14px 28px; border-radius: 999px; font-weight: 700; font-size: 18px; text-decoration: none; transition: transform 160ms var(--ease), background-color 160ms var(--ease); }
+  .btn svg { width: 22px; height: 22px; flex: none; }
+  .btn:active { transform: scale(0.97); }
+  .btn.cream { background: var(--on-berry); color: var(--berry-lo); box-shadow: 0 14px 30px -14px oklch(15% 0.06 10 / 0.8); }
+  .btn.berry { background: var(--berry); color: var(--on-berry); box-shadow: 0 14px 30px -16px oklch(36% 0.13 10 / 0.9); }
+  @media (hover: hover) { .btn.cream:hover { background: #fff; } .btn.berry:hover { background: var(--berry-hi); } }
+
+  /* Portada */
+  .hero { background: radial-gradient(120% 90% at 85% 0%, var(--berry-hi), var(--berry) 45%, var(--berry-lo)); color: var(--on-berry); overflow: hidden; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--f-display); font-weight: 600; font-size: 25px; letter-spacing: -0.02em; color: var(--on-berry); text-decoration: none; }
+  .brand svg { width: 17px; height: 26px; flex: none; }
+  .brand i { font-weight: 400; color: var(--on-berry-2); }
+  .top a.mini { font-weight: 600; font-size: 15px; text-decoration: none; color: var(--on-berry); padding: 9px 16px; border: 1px solid oklch(96.5% 0.022 65 / 0.35); border-radius: 999px; transition: background-color 160ms var(--ease); }
+  @media (hover: hover) { .top a.mini:hover { background: oklch(96.5% 0.022 65 / 0.12); } }
+  .hero-in { display: grid; gap: 40px; padding-top: 26px; }
+  .hero h1 { font-size: clamp(3.1rem, 14.5vw, 6rem); }
+  .hero h1 em { color: var(--on-berry-2); }
+  .hero .lead { margin-top: 20px; font-size: 19px; line-height: 1.6; font-weight: 500; color: var(--on-berry-2); max-width: 32ch; }
+  .hero .cta { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+  .hero .from { font-size: 15px; font-weight: 500; color: var(--on-berry-2); }
+  .hero .from b { color: var(--on-berry); font-size: 17px; font-variant-numeric: tabular-nums; }
+  .arch { position: relative; margin: 0 auto -1px; width: min(100%, 420px); aspect-ratio: 4 / 4.6; border-radius: 999px 999px 0 0; overflow: hidden; background: var(--blush); box-shadow: 0 0 0 10px oklch(96.5% 0.022 65 / 0.1); animation: rise 900ms var(--ease) both; }
+  .arch img { width: 100%; height: 100%; object-fit: cover; }
+  @keyframes rise { from { opacity: 0.35; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+  @media (min-width: 880px) {
+    .hero-in { grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: end; padding-top: 44px; }
+    .hero-text { padding-bottom: 88px; }
+    .arch { width: 100%; max-width: 440px; margin-right: 0; }
+  }
+
+  /* Cinta */
+  .tape { background: var(--blush); color: var(--berry-lo); overflow: hidden; border-bottom: 1px solid var(--blush-deep); }
+  .tape div { display: flex; width: max-content; animation: slide 26s linear infinite; }
+  .tape span { display: inline-flex; align-items: center; gap: 22px; padding: 14px 11px; font-family: var(--f-display); font-style: italic; font-size: 20px; white-space: nowrap; }
+  .tape span::after { content: ""; width: 7px; height: 11px; border-radius: 7px 7px 2px 2px; background: var(--berry-hi); }
+  @keyframes slide { to { transform: translateX(-50%); } }
+
+  /* Precios */
+  .menu { padding: 72px 0 80px; }
+  .menu h2 { font-size: clamp(2.5rem, 10vw, 4rem); }
+  .menu h2 em { color: var(--berry-hi); }
+  .menu .sub { margin-top: 14px; color: var(--ink-2); max-width: 40ch; }
+  .list { list-style: none; margin: 34px 0 0; padding: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 28px; overflow: hidden; box-shadow: 0 30px 60px -40px oklch(36% 0.13 10 / 0.45); }
+  .list a { display: grid; grid-template-columns: 1fr auto; gap: 2px 18px; align-items: center; padding: 22px 22px; text-decoration: none; color: inherit; border-top: 1px solid var(--line); transition: background-color 160ms var(--ease); }
+  .list li:first-child a { border-top: 0; }
+  .list a:active { background: var(--blush); }
+  @media (hover: hover) { .list a:hover { background: oklch(96% 0.03 30); } .list a:hover .go { transform: translateX(4px); } }
+  .list h3 { font-family: var(--f-display); font-weight: 600; font-size: 23px; letter-spacing: -0.015em; line-height: 1.15; }
+  .list p { grid-column: 1; color: var(--ink-2); font-size: 16px; }
+  .list .price { grid-row: 1 / span 2; grid-column: 2; display: inline-flex; align-items: center; gap: 12px; font-family: var(--f-display); font-weight: 600; font-size: 32px; font-variant-numeric: tabular-nums; color: var(--berry-hi); white-space: nowrap; }
+  .list .go { width: 34px; height: 34px; border-radius: 50%; background: var(--berry); color: var(--on-berry); display: grid; place-items: center; transition: transform 200ms var(--ease); }
+  .list .go svg { width: 16px; height: 16px; }
+  .menu .note { margin-top: 16px; font-size: 15px; color: var(--ink-2); }
+  @media (min-width: 880px) { .menu { padding: 112px 0; } .menu .cols { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 72px; align-items: start; } .list { margin-top: 0; } .list a { padding: 26px 30px; } .menu .head { position: sticky; top: 40px; } }
+
+  /* Fotos */
+  .duo { background: var(--blush); padding: 72px 0; }
+  .duo-in { display: grid; gap: 34px; align-items: center; }
+  .duo h2 { font-size: clamp(2.3rem, 9vw, 3.6rem); color: var(--berry-lo); }
+  .duo p { margin-top: 14px; color: oklch(38% 0.09 12); font-weight: 500; max-width: 34ch; }
+  .frames { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+  .frames img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; background: var(--blush-deep); }
+  .frames img:first-child { border-radius: 999px 999px 22px 22px; }
+  .frames img:last-child { border-radius: 22px 22px 999px 999px; margin-top: 44px; }
+  @media (min-width: 880px) { .duo { padding: 112px 0; } .duo-in { grid-template-columns: 1fr 1fr; gap: 80px; } .frames { gap: 22px; } }
+
+  /* Pasos */
+  .how { padding: 72px 0; }
+  .how h2 { font-size: clamp(2.3rem, 9vw, 3.6rem); }
+  .how h2 em { color: var(--berry-hi); }
+  .steps { list-style: none; counter-reset: s; margin: 34px 0 0; padding: 0; display: grid; gap: 26px; }
+  .steps li { counter-increment: s; display: grid; grid-template-columns: 54px 1fr; gap: 16px; align-items: start; }
+  .steps li::before { content: counter(s); font-family: var(--f-display); font-style: italic; font-weight: 400; font-size: 54px; line-height: 0.9; color: var(--berry-hi); }
+  .steps b { display: block; font-size: 20px; line-height: 1.3; }
+  .steps span { color: var(--ink-2); }
+  @media (min-width: 880px) { .how { padding: 112px 0; } .steps { grid-template-columns: repeat(3, 1fr); gap: 48px; } }
+
+  /* Cierre */
+  .end { background: radial-gradient(120% 120% at 10% 100%, var(--berry-hi), var(--berry) 50%, var(--berry-lo)); color: var(--on-berry); padding: 80px 0; }
+  .end h2 { font-size: clamp(2.8rem, 12vw, 5rem); max-width: 12ch; }
+  .end h2 em { color: var(--on-berry-2); }
+  .end p { margin-top: 16px; color: var(--on-berry-2); max-width: 36ch; font-weight: 500; line-height: 1.6; }
+  .end .cta { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 26px; }
+  .end .num { font-size: 21px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: 0.01em; }
+  .end .num small { display: block; font-size: 14px; font-weight: 500; color: var(--on-berry-2); letter-spacing: 0; }
+  @media (min-width: 880px) { .end { padding: 128px 0; } }
+  footer { padding: 24px 0; font-size: 14px; color: var(--ink-2); }
+
+  /* Barra fija de reserva en el móvil */
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); background: oklch(96.5% 0.022 65 / 0.94); border-top: 1px solid var(--line); }
+  .bar .btn { width: 100%; min-height: 54px; }
+  @media (min-width: 880px) { .bar { display: none; } body { padding-bottom: 0; } }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .arch, .tape div { animation: none; } .btn, .list a, .list .go { transition: none; } }
+</style>
+</head>
+<body>
+
+<div class="hero" id="inicio">
+  <header class="wrap top">
+    <a class="brand" href="#inicio">
+      <svg viewBox="0 0 34 52" aria-hidden="true"><path d="M2 52V19C2 8 9 1 17 1s15 7 15 18v33z" fill="oklch(84% 0.07 28)"/><path d="M9 40V20c0-6 2-10 5-12" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/></svg>
+      <span>Nails<i>'wilmary</i></span>
+    </a>
+    <a class="mini" href="#precios">Precios</a>
+  </header>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1>Uñas bonitas <em>sin salir</em> de casa.</h1>
+      <p class="lead">Manicura y pedicura a domicilio. Tú eliges el día, la hora y el color.</p>
+      <div class="cta">
+        <a class="btn cream" data-wa="Hola Wilmary, quiero reservar una cita para uñas a domicilio." href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.5 23.5l6-1.6a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8m-8.4 18.1c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6m5.4-7.3c-.3-.1-1.7-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2c.2.2 2.2 3.3 5.2 4.6 1.9.8 2.7.9 3.6.8.6-.1 1.7-.7 2-1.4s.2-1.2.2-1.4c-.1-.1-.3-.2-.6-.3"/></svg>
+          Reservar por WhatsApp
+        </a>
+        <span class="from">Manos y pies desde <b>10 $</b></span>
+      </div>
+    </div>
+    <div class="arch"><img src="hero.jpg" alt="Manos con manicura en tono rosa" width="900" height="1050"></div>
+  </div>
+</div>
+
+<div class="tape" aria-hidden="true"><div>
+  <span>Manicura</span><span>Pedicura</span><span>Semipermanente</span><span>Nivelación</span><span>Jelly tip</span><span>A domicilio</span>
+  <span>Manicura</span><span>Pedicura</span><span>Semipermanente</span><span>Nivelación</span><span>Jelly tip</span><span>A domicilio</span>
+  <span>Manicura</span><span>Pedicura</span><span>Semipermanente</span><span>Nivelación</span><span>Jelly tip</span><span>A domicilio</span>
+  <span>Manicura</span><span>Pedicura</span><span>Semipermanente</span><span>Nivelación</span><span>Jelly tip</span><span>A domicilio</span>
+</div></div>
+
+<main>
+  <section class="menu" id="precios">
+    <div class="wrap cols">
+      <div class="head">
+        <h2>Servicios <em>y precios</em></h2>
+        <p class="sub">Toca el que quieras y me llega tu mensaje por WhatsApp para cuadrar día y hora.</p>
+      </div>
+      <div>
+        <ul class="list">
+          <li><a data-wa="Hola Wilmary, quiero una cita para manos y pies sencillos (10 $)." href="#" target="_blank" rel="noopener">
+            <h3>Manos y pies sencillos</h3>
+            <p>Manicura y pedicura con esmalte tradicional.</p>
+            <span class="price">10 $ <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+          </a></li>
+          <li><a data-wa="Hola Wilmary, quiero una cita para manos y pies semis (12 $)." href="#" target="_blank" rel="noopener">
+            <h3>Manos y pies semis</h3>
+            <p>Manicura y pedicura con esmalte semipermanente.</p>
+            <span class="price">12 $ <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+          </a></li>
+          <li><a data-wa="Hola Wilmary, quiero una cita para manos con nivelación y semipermanente (10 $)." href="#" target="_blank" rel="noopener">
+            <h3>Manos con nivelación</h3>
+            <p>Nivelación de la uña con esmalte semipermanente.</p>
+            <span class="price">10 $ <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+          </a></li>
+          <li><a data-wa="Hola Wilmary, quiero una cita para jelly tip (12 $)." href="#" target="_blank" rel="noopener">
+            <h3>Jelly tip</h3>
+            <p>Uñas con tips de gel.</p>
+            <span class="price">12 $ <span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span>
+          </a></li>
+        </ul>
+        <p class="note">Precios en dólares.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="duo">
+    <div class="wrap duo-in">
+      <div class="frames" aria-hidden="true">
+        <img src="foto-1.jpg" alt="" width="800" height="800">
+        <img src="foto-2.jpg" alt="" width="800" height="800">
+      </div>
+      <div>
+        <h2>Tú en tu sofá. <em>Yo me encargo de tus uñas.</em></h2>
+        <p>Sin traslados ni esperas: te atiendo en tu casa, a la hora que acordemos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap how">
+    <h2>Así <em>de fácil</em></h2>
+    <ol class="steps">
+      <li><div><b>Escríbeme por WhatsApp</b><span>Dime qué servicio quieres.</span></div></li>
+      <li><div><b>Cuadramos día y hora</b><span>La que mejor te venga a ti.</span></div></li>
+      <li><div><b>Voy a tu casa</b><span>Y te hago las uñas sin que tengas que moverte.</span></div></li>
+    </ol>
+  </section>
+
+  <section class="end">
+    <div class="wrap">
+      <h2>¿Te las hago <em>esta semana?</em></h2>
+      <p>Escríbeme y te digo qué días tengo libres.</p>
+      <div class="cta">
+        <a class="btn cream" data-wa="Hola Wilmary, quiero reservar una cita para uñas a domicilio. ¿Qué días tienes libres?" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.5 23.5l6-1.6a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8m-8.4 18.1c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6m5.4-7.3c-.3-.1-1.7-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2c.2.2 2.2 3.3 5.2 4.6 1.9.8 2.7.9 3.6.8.6-.1 1.7-.7 2-1.4s.2-1.2.2-1.4c-.1-.1-.3-.2-.6-.3"/></svg>
+          Escribir a Wilmary
+        </a>
+        <span class="num">+58 424-5573811<small>WhatsApp</small></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">Nails'wilmary · Uñas a domicilio</footer>
+
+<div class="bar">
+  <a class="btn berry" data-wa="Hola Wilmary, quiero reservar una cita para uñas a domicilio." href="#" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.5 23.5l6-1.6a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8m-8.4 18.1c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.6.9 1-3.5-.2-.4a9.8 9.8 0 1 1 8.2 4.6m5.4-7.3c-.3-.1-1.7-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2c.2.2 2.2 3.3 5.2 4.6 1.9.8 2.7.9 3.6.8.6-.1 1.7-.7 2-1.4s.2-1.2.2-1.4c-.1-.1-.3-.2-.6-.3"/></svg>
+    Reservar por WhatsApp
+  </a>
+</div>
+
+<script>
+  // Todos los botones abren WhatsApp con el mensaje ya escrito
+  var PHONE = '584245573811';
+  document.querySelectorAll('[data-wa]').forEach(function (a) {
+    a.href = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(a.getAttribute('data-wa'));
+  });
+</script>
+</body>
+</html>
